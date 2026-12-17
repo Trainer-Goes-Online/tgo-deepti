@@ -41,6 +41,7 @@ import {
   trackInitiateCheckout,
 } from '@/lib/track';
 import { SiteFooter } from '@/components/shared/SiteFooter';
+import { CHRISTMAS_BAR, ChristmasBar } from './ChristmasBar';
 import { asset } from '@/components/shared/asset-version';
 import { PaymentLogos } from '@/components/shared/PaymentLogos';
 import {
@@ -292,7 +293,8 @@ export default function CheckoutPage() {
   };
 
   return (
-    <div className="dp-pay">
+    <div className={CHRISTMAS_BAR ? 'dp-pay sm-xmas' : 'dp-pay'}>
+      {CHRISTMAS_BAR && <ChristmasBar />}
       <section className="pay-body">
         <div className="wrap">
           <div className="pay-mast">
